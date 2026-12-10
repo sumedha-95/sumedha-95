@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4677e3de-3764-41f1-9cec-8e4c7c873ed8" alt="Sumedha coding a serious AI project from a side and rear view" width="100%" />
+  <img src="https://github.com/user-attachments/assets/4677e3de-3764-41f1-9cec-8e4c7c873ed8" alt="Sumedha coding a serious AI project from a side and rear view" width="450" />
 </p>
 
 ---
